@@ -19,11 +19,13 @@ during data exchange.
 7.	Application Layer: It is the topmost layer of the OSI model. It provides network services directly to users and applications. Examples include HTTP, FTP, and SMTP, which are used for web browsing, file transfer, and email communication.
 Working of the OSI Model
 When a user sends data, it travels from the Application Layer (Layer 7) down to the Physical Layer (Layer 1). Each layer adds the necessary information before passing the data to the next layer. At the receiver's end, the data travels from the Physical Layer back up to the Application Layer. Each layer removes and processes the information added by the corresponding sender-side layer. This process is called encapsulation and decapsulation.
+
 Advantages of the OSI Model
 •	It makes network communication easier to understand.
 •	It helps in identifying and troubleshooting network problems.
 •	It supports communication between different types of devices.
 •	It divides complex networking tasks into seven manageable layers.
 •	It helps developers design and maintain network protocols.
+
 Conclusion
 The OSI model is an essential part of computer networking because it explains how data travels between devices through seven different layers. Each layer performs a specific function and works with other layers to ensure successful communication. It provides a standard framework for understanding, designing, and troubleshooting computer networks.
