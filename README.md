@@ -1,4 +1,4 @@
-# CN-SLA-01
+# CN-SLA
 
 Chosen Topic: OSI Model in Computer Networks
 
